@@ -36,7 +36,7 @@ CampusFlow fixes this by giving every request a ticket. It:
 - No external packages needed (standard library only: `json`, `unittest`).
 
 ```bash
-git clone https://github.com/aogbanje/campusflow.git
+git clone https://github.com/abrahamogbanje/campusflow.git
 cd campusflow
 ```
 
