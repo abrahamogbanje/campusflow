@@ -153,7 +153,7 @@ weakened, and `tests/test_tickets.py` was not modified at all.
 ## 6. Reproducing from a fresh clone
 
 ```bash
-git clone https://github.com/aogbanje/campusflow.git
+git clone https://github.com/abrahamogbanje/campusflow.git
 cd campusflow
 python3 -m unittest discover -s tests -v
 python3 main.py
