@@ -110,25 +110,6 @@ critical > high > medium > low, with earlier numeric IDs first for ties
 in it. Tickets that are `open` *or* `in_progress` are still counted as
 "unresolved" in the reports.
 
-### Follow-up notes
-
-Each ticket carries a `notes` list. A note is:
-
-```json
-{"note_id": "N001", "author": "Mentor A", "message": "Rebooted the AP."}
-```
-
-- Notes can only be added while a ticket is `open` or `in_progress`. A
-  resolved ticket refuses new notes until it is reopened — this is the same
-  rule as assignment.
-- The author label must not be blank.
-- The message must be 5–300 characters after trimming.
-- A rejected note does **not** consume a note ID. IDs are derived from the
-  notes that exist, so the sequence never has holes and never repeats.
-- Notes are preserved through resolve and reopen.
-- Note IDs are unique **within a ticket**. A note is identified by its ticket
-  ID plus its note ID, so `T001/N001` and `T002/N001` are different notes.
-
 ## Search and filters (option 7)
 
 Search is **read-only**: it returns matching tickets and never adds, edits or
